@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 SauceDemo Functional Testing Project
 Scripted functional testing of the SauceDemo e-commerce application, covering requirement analysis, test design, execution, defect reporting and traceability.
 Overview
@@ -55,3 +56,6 @@ Key Learnings
 Testing the same flows with different user types showed that a feature working for one user does not mean it works for all. The RTM made coverage gaps easy to see.
 Author
 Raviteja Bole (LinkedIn)
+=======
+# SauceDemo-Functional-Testing
+>>>>>>> 2ac9a28850f8ccd62003ec0983166dcafe601c8d
