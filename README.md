@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 SauceDemo Functional Testing Project
 Scripted functional testing of the SauceDemo e-commerce application, covering requirement analysis, test design, execution, defect reporting and traceability.
 Overview
